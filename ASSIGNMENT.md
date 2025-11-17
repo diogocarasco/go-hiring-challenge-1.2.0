@@ -12,11 +12,11 @@ Writing Idiomatic Go code is crucial, so we will focus on clarity and simplicity
 
 2. Create a new model for Product Categories, and make sure products are linked to them based on the following:
 
-   - Categories will have the following fields:
+   OK - Categories will have the following fields:
      - ID (internal use only)
      - Code (human-readable unique identifier)
      - Name (human-readable name)
-   - There will be 3 categories: "Clothing", "Shoes", and "Accessories".
+   OK - There will be 3 categories: "Clothing", "Shoes", and "Accessories".
      - _PROD001, PROD004, PROD007_ will belong to "Clothing".
      - _PROD002, PROD006_ will belong to "Shoes".
      - _PROD003, PROD005, PROD008_ will belong to "Accessories".
